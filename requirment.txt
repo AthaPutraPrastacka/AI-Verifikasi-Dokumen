@@ -1,0 +1,13 @@
+streamlit
+pymongo
+tensorflow
+numpy
+opencv-python
+pillow
+pytesseract
+fitz
+pdf2image
+pandas
+openpyxl
+matplotlib
+easyocr
